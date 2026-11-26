@@ -1,6 +1,6 @@
 # Henrique Issao Kato
 
-Estudante de Engenharia de Computação no Instituto Nacional de Telecomunicações (INATEL), atualmente no 7° Período.
+Estudante de Engenharia de Computação no Instituto Nacional de Telecomunicações (INATEL), atualmente no 8° Período.
 
 Possuo interesse nas áreas de desenvolvimento web, Sensores IoT, Front-End, Microcontroladores, DevOps e QA.
 
